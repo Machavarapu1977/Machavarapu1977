@@ -1,26 +1,39 @@
-Hi, I'm Sahiti Machavarapu 👋
+<h1 align="center">Hi, I'm Sahiti Machavarapu 👋</h1>
 
-AI & Machine Learning undergraduate at Aditya University. I build LLM applications and full-stack web apps.
+<p align="center">
+  <b>AI & ML undergraduate at Aditya University</b><br>
+  I build LLM applications and full-stack web apps.
+</p>
 
-LinkedIn · Email
+<p align="center">
+  <a href="https://www.linkedin.com/in/sahitimachavarapu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:sahitimachavarapu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email"></a>
+</p>
 
-About me
-🎓 B.Tech in AI & ML (2024 – present), CGPA 8.63/10
-💼 Software Engineering Intern at Seneca Global (May – Jun 2026): full-stack ERP with the MERN stack and PostgreSQL
-🤖 Interested in Generative AI, RAG and NLP
-🏆 3rd place in a National AI/ML Hackathon among 50+ teams
-🧩 500+ Data Structures and Algorithms problems solved
-Featured projects
-Project	What it does	Built with
-Haven	Mental health support chatbot with context-aware replies and risk detection	FastAPI, LLMs
-Architectural Firm ERP	Employee, project, attendance and time tracking with role-based access	React, Express.js, PostgreSQL
-RAG Document Q&A	Answers questions from documents using semantic retrieval	LangChain, FAISS, ChromaDB
-Tech stack
+---
 
-Languages: Python · Java · JavaScript · C · C++
+## 🙋‍♀️ About me
 
-AI / ML: Machine Learning · Deep Learning · NLP · RAG · Prompt Engineering · LangChain · Hugging Face · Scikit-Learn · Pandas · NumPy · Matplotlib
+- 🎓 B.Tech in AI & ML (2024 – present), CGPA 8.63/10
+- 💼 Software Engineering Intern at Seneca Global (May – Jun 2026)
+- 🤖 Interested in Generative AI, RAG and NLP
+- 🏆 3rd place, National AI/ML Hackathon (50+ teams)
+- 🧩 500+ DSA problems solved
 
-Backend & data: FastAPI · Flask · MySQL · PostgreSQL · FAISS · ChromaDB
+## 🚀 Featured projects
 
-Tools & cloud: Git · GitHub · Docker · Linux · AWS (EC2, S3)
+| Project | What it does | Built with |
+|---|---|---|
+| **Haven** | Mental health chatbot with risk detection | FastAPI, LLMs |
+| **Architectural Firm ERP** | Employee, project and time tracking | React, Express.js, PostgreSQL |
+| **RAG Document Q&A** | Answers questions from documents | LangChain, FAISS, ChromaDB |
+
+## 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, Java, JavaScript, C, C++ |
+| **AI / ML** | LangChain, Hugging Face, Scikit-Learn, Pandas, NumPy, Matplotlib |
+| **Backend** | FastAPI, Flask |
+| **Databases** | MySQL, PostgreSQL, FAISS, ChromaDB |
+| **Tools & cloud** | Git, GitHub, Docker, Linux, AWS (EC2, S3) |
