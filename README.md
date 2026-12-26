@@ -10,7 +10,9 @@
   <a href="https://www.linkedin.com/in/sahiti-machavarapu-82b58a336/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=inspire&logoColor=00FF41" alt="LinkedIn"></a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sahitimachavarapu@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email"></a>
 </p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Machavarapu1977/Machavarapu1977/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
+</p>
 ---
 
 ## ⚡ `> about_me`
